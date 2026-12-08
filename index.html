@@ -276,6 +276,9 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
 .svc-panel { margin-top: 16px; padding: 14px 18px; border-left: 3px solid var(--signal); background: #26261f; border-radius: 0 14px 14px 0; color: #e8e8dc; font-size: 16px; line-height: 1.5; }
 .svc-panel[hidden] { display: none; }
 .svc-panel p[hidden] { display: none; }
+.series-card { background: var(--paper); border-radius: 24px; padding: clamp(20px, 3vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+.series-card h4 { font-size: clamp(22px, 2.4vw, 28px); }
+.series-card p { color: var(--muted); margin-top: 6px; }
 </style>
 
 <div class="top">
@@ -410,6 +413,23 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
         <p data-i18n="pf5P">Горизонтальный ролик без титров: тёплая летняя история двух героев на природе, с цветами, озером и полем. Эксперимент со светом и настроением.</p>
         <ul class="pills"><li data-i18n="pf5a">горизонтальное видео</li><li data-i18n="pf5b">без титров</li><li data-i18n="pf5c">свет и настроение</li></ul>
       </article>
+      </div>
+    </div>
+    <div class="folder" id="series">
+      <div class="cell folder-head">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+        <div>
+          <h3 class="d" data-i18n="srT">Сериалы</h3>
+          <p class="fsub" data-i18n="srS">Серии в Instagram</p>
+          <p class="fdesc" data-i18n="srP">Видеосериалы выходят в Instagram: несколько серий с одними героями и единым стилем.</p>
+        </div>
+      </div>
+      <div class="series-card">
+        <div>
+          <h4 class="d" data-i18n="srCT">Все серии в Instagram</h4>
+          <p data-i18n="srCP">Все эпизоды сериалов собраны в моём профиле Instagram.</p>
+        </div>
+        <a class="btn" href="https://www.instagram.com/digital_aiyl/" target="_blank" rel="noopener" data-i18n="srBtn">Смотреть в Instagram ↗</a>
       </div>
     </div>
     <div class="folder" id="project">
@@ -560,6 +580,7 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       <div class="hd"><h2 class="d h" id="contacts-t" data-i18n="cH">контакты</h2></div>
       <div><b>Telegram:</b><a class="lnk" href="https://t.me/twingagira" target="_blank" rel="noopener">@twingagira <i aria-hidden="true">↗</i></a></div>
       <div><b>WhatsApp:</b><a class="lnk" href="https://wa.me/996700289781" target="_blank" rel="noopener">+996 700 289 781 <i aria-hidden="true">↗</i></a></div>
+      <div><b>Instagram:</b><a class="lnk" href="https://www.instagram.com/digital_aiyl/" target="_blank" rel="noopener">@digital_aiyl <i aria-hidden="true">↗</i></a></div>
       <div><b data-i18n="cEm">Почта:</b><a class="lnk" id="mail-text" href="mailto:perizat.mamutalieva@gmail.com">perizat.mamutalieva@gmail.com</a><button class="copy" type="button" data-copy="perizat.mamutalieva@gmail.com" data-i18n="cCopy">Копировать</button></div>
     </div>
   </section>
@@ -577,6 +598,7 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       langLabel: "тил", langAria: "Баракчанын тили", avail: "Жаңы долбоорлорго даярмын · Кыргызстан жана онлайн",
   aboutP3: "Салам, мен Перизат. Мен тренермин: жасалма интеллекттин базалык куралдары боюнча тренингдерди өткөрөм жана ЖИни колдонуунун негизги көндүмдөрүнө жөнөкөй тил менен, иш жүзүндө үйрөтөм.", svc9: "ЖИ куралдары боюнча тренингдер", svc10: "ЖИнин негизги көндүмдөрүнө үйрөтүү",
   aboutP4: "Ошондой эле долбоорлор жана уюмдар үчүн СММ жана PR жүргүзө алам.", svc11: "СММ жана PR",
+  srT: "Сериалдар", srS: "Серияларым Instagram'да", srP: "Видеосериалдар Instagram'да чыгат: бирдей каармандар жана бирдей стиль менен бир нече серия.", srCT: "Бардык серияларды Instagram'да көрүңүз", srCP: "Сериалдардын бардык эпизоддору менин Instagram профилимде жайгашкан.", srBtn: "Instagram'да көрүү ↗",
   tEl: "үн коюу", tOa: "сүрөттөр жана видео", tHf: "сүрөттөр жана видео", tGe: "ЖИ-жардамчы", tDs: "тексттер", tCc: "монтаж", tCv: "дизайн",
   svcD9: "Тренингден кийин угуучу ЖИнин негизин түшүнөт: ал эмне экенин, эмнени жана кантип колдонсо болорун билет жана жасалма интеллект куралдарын ишенимдүү колдоно баштайт.", svcD10: "ЖИни нөлдөн баштап жөнөкөй тил менен, иш жүзүндө үйрөтөм: биринчи суроолордон тартып иште ишенимдүү колдонууга чейин.", svcD11: "Долбооруңуз же уюмуңуз үчүн стратегия түзүп, СММ жүргүзүүнүн планын иштеп чыга алам.", svcD1: "Отчётторду жана татаал маалыматты роликтерге айландырууга болот: сандар, процесстер жана долбоордун жыйынтыктары бир мүнөттө түшүнүктүү болот.", svcD2: "Мультфильм форматындагы окуялар жана жомоктор: идеядан жана раскадровкадан үн коюлган даяр мультфильмге чейин.", svcD3: "Келечектеги роликтин кадр-кадры менен планы: видео жасалганга чейин окуя кандай көрүнөрүн көрсөтөм.", svcD4: "Пластилин анимациясы: окуялар жана социалдык тармактар үчүн жылуу, таанымал каармандар.", svcD5: "Ролик жана сериялар үчүн сценарий жазам: кыска, түшүнүктүү, орус жана кыргыз тилдеринде.", svcD6: "Каармандарды түзөм жана алардын сырткы көрүнүшүн бардык кадрда жана сериядо бирдей кармайм.", svcD7: "Instagram, Facebook жана башка социалдык тармактар үчүн кыска вертикалдуу роликтер.", svcD8: "Бир эле каармандар жана бирдей стиль менен бир нече серияга созулган окуялар.",
   aboutP2: "Мен «VIBES» долбоорунда (Кыргызстандагы SOS Балдар айылдары) жумушка орноштуруу боюнча адис болуп иштейм, ошондуктан жаштар менен кандай сүйлөшүүнү жана татаал нерсени жөнөкөй түшүндүрүүнү жакшы билем.",
@@ -668,6 +690,7 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       langLabel: "language", langAria: "Page language", avail: "Open for projects · Kyrgyzstan and online",
   aboutP3: "Hi, I'm Perizat. I'm a trainer: I run trainings on basic AI tools and teach basic AI skills in plain language, hands-on.", svc9: "AI tools trainings", svc10: "Basic AI skills coaching",
   aboutP4: "I can also run SMM and PR for projects and organizations.", svc11: "SMM and PR",
+  srT: "Series", srS: "Episodes on Instagram", srP: "Video series are released on Instagram: several episodes with the same heroes and one consistent style.", srCT: "Watch all episodes on Instagram", srCP: "All episodes of my series are in my Instagram profile.", srBtn: "Watch on Instagram ↗",
   tEl: "voiceover", tOa: "images and video", tHf: "images and video", tGe: "AI assistant", tDs: "texts", tCc: "editing", tCv: "design",
   svcD9: "After my trainings, participants understand the basics of AI: what it is, what it can be used for and how, in work and in life, and start using AI tools with confidence.", svcD10: "I teach how to use AI from scratch, in plain language and hands-on: from the first prompts to confident use at work.", svcD11: "I can build a strategy and put together an SMM plan for your project or organization.", svcD1: "Reports and complex data can be turned into videos: figures, processes and project results become clear in a minute.", svcD2: "Stories and fairy tales as cartoons: from the idea and storyboard to a finished cartoon with voiceover.", svcD3: "A frame-by-frame plan of the future video: I show how the story will look before the video is made.", svcD4: "Clay animation: warm, recognizable characters for stories and social media.", svcD5: "I write scripts for videos and series: short, clear, in Russian and Kyrgyz.", svcD6: "I create characters and keep their look the same across all frames and episodes.", svcD7: "Short vertical videos for Instagram, Facebook and other social networks.", svcD8: "Multi-episode stories with the same heroes and one consistent style.",
   aboutP2: "I work as an employment specialist at the VIBES project (SOS Children's Villages Kyrgyzstan), so I know how to talk to young people and explain complex things simply.",
