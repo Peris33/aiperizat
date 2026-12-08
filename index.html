@@ -268,6 +268,14 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
 .track > .work h4 { font-size: 21px; }
 .track > .work p { font-size: 15px; }
 @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
+.svcs li { padding: 0; }
+.svc-btn { font: inherit; color: inherit; background: none; border: 0; border-radius: 999px; padding: 3px 16px; cursor: pointer; }
+.svc-btn::first-letter { text-transform: uppercase; }
+.svc-btn[aria-expanded="true"] { background: var(--signal); color: var(--on-signal); font-weight: 600; }
+.svcs li:has(.svc-btn[aria-expanded="true"]) { border-color: var(--signal); }
+.svc-panel { margin-top: 16px; padding: 14px 18px; border-left: 3px solid var(--signal); background: #26261f; border-radius: 0 14px 14px 0; color: #e8e8dc; font-size: 16px; line-height: 1.5; }
+.svc-panel[hidden] { display: none; }
+.svc-panel p[hidden] { display: none; }
 </style>
 
 <div class="top">
@@ -318,9 +326,10 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       </div>
       <div class="cell">
         <h2 class="d h" data-i18n="svcH">услуги</h2>
-        <ul class="pills">
-          <li data-i18n="svc9">тренинги по ИИ-инструментам</li><li data-i18n="svc10">обучение базовым навыкам ИИ</li><li data-i18n="svc11">СММ и PR</li><li data-i18n="svc1">объясняющие ролики</li><li data-i18n="svc2">мультфильмы</li><li data-i18n="svc3">раскадровки</li><li data-i18n="svc4">клеймейшн</li><li data-i18n="svc5">сценарии</li><li data-i18n="svc6">дизайн персонажей</li><li data-i18n="svc7">ролики для соцсетей</li><li data-i18n="svc8">серии роликов</li>
+        <ul class="pills svcs" role="list">
+          <li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD9" data-i18n="svc9">тренинги по ИИ-инструментам</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD10" data-i18n="svc10">обучение базовым навыкам ИИ</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD11" data-i18n="svc11">СММ и PR</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD1" data-i18n="svc1">объясняющие ролики</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD2" data-i18n="svc2">мультфильмы</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD3" data-i18n="svc3">раскадровки</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD4" data-i18n="svc4">клеймейшн</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD5" data-i18n="svc5">сценарии</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD6" data-i18n="svc6">дизайн персонажей</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD7" data-i18n="svc7">ролики для соцсетей</button></li><li><button type="button" class="svc-btn" aria-expanded="false" aria-controls="svcPanel" data-d="svcD8" data-i18n="svc8">серии роликов</button></li>
         </ul>
+        <div class="svc-panel" id="svcPanel" role="region" aria-live="polite" hidden><p id="svcD9" data-i18n="svcD9" hidden>После моих тренингов слушатель понимает базу ИИ: что это такое, что и как можно использовать в работе и в жизни, и уверенно начинает пользоваться ИИ-инструментами.</p><p id="svcD10" data-i18n="svcD10" hidden>Учу пользоваться ИИ с нуля, простым языком и на практике: от первых запросов до уверенного применения в работе.</p><p id="svcD11" data-i18n="svcD11" hidden>Могу выстроить стратегию и составить план ведения СММ для вашего проекта или организации.</p><p id="svcD1" data-i18n="svcD1" hidden>Отчёты и сложные данные можно визуализировать в роликах: цифры, процессы и результаты проекта становятся понятными за минуту.</p><p id="svcD2" data-i18n="svcD2" hidden>Истории и сказки в формате мультфильма: от идеи и раскадровки до готового мультфильма с озвучкой.</p><p id="svcD3" data-i18n="svcD3" hidden>Покадровый план будущего ролика: показываю, как будет выглядеть история, ещё до создания видео.</p><p id="svcD4" data-i18n="svcD4" hidden>Пластилиновая анимация: тёплые, узнаваемые персонажи для историй и соцсетей.</p><p id="svcD5" data-i18n="svcD5" hidden>Пишу сценарии для роликов и серий: коротко, понятно, на русском и кыргызском.</p><p id="svcD6" data-i18n="svcD6" hidden>Создаю героев и сохраняю их внешность одинаковой во всех кадрах и сериях.</p><p id="svcD7" data-i18n="svcD7" hidden>Короткие вертикальные ролики для Instagram, Facebook и других соцсетей.</p><p id="svcD8" data-i18n="svcD8" hidden>Истории на несколько серий с одними героями и единым стилем.</p></div>
       </div>
     </div>
 
@@ -561,6 +570,7 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       langLabel: "тил", langAria: "Баракчанын тили", avail: "Жаңы долбоорлорго даярмын · Кыргызстан жана онлайн",
   aboutP3: "Салам, мен Перизат. Мен тренермин: жасалма интеллекттин базалык куралдары боюнча тренингдерди өткөрөм жана ЖИни колдонуунун негизги көндүмдөрүнө жөнөкөй тил менен, иш жүзүндө үйрөтөм.", svc9: "ЖИ куралдары боюнча тренингдер", svc10: "ЖИнин негизги көндүмдөрүнө үйрөтүү",
   aboutP4: "Ошондой эле долбоорлор жана уюмдар үчүн СММ жана PR жүргүзө алам.", svc11: "СММ жана PR",
+  svcD9: "Тренингден кийин угуучу ЖИнин негизин түшүнөт: ал эмне экенин, эмнени жана кантип колдонсо болорун билет жана жасалма интеллект куралдарын ишенимдүү колдоно баштайт.", svcD10: "ЖИни нөлдөн баштап жөнөкөй тил менен, иш жүзүндө үйрөтөм: биринчи суроолордон тартып иште ишенимдүү колдонууга чейин.", svcD11: "Долбооруңуз же уюмуңуз үчүн стратегия түзүп, СММ жүргүзүүнүн планын иштеп чыга алам.", svcD1: "Отчётторду жана татаал маалыматты роликтерге айландырууга болот: сандар, процесстер жана долбоордун жыйынтыктары бир мүнөттө түшүнүктүү болот.", svcD2: "Мультфильм форматындагы окуялар жана жомоктор: идеядан жана раскадровкадан үн коюлган даяр мультфильмге чейин.", svcD3: "Келечектеги роликтин кадр-кадры менен планы: видео жасалганга чейин окуя кандай көрүнөрүн көрсөтөм.", svcD4: "Пластилин анимациясы: окуялар жана социалдык тармактар үчүн жылуу, таанымал каармандар.", svcD5: "Ролик жана сериялар үчүн сценарий жазам: кыска, түшүнүктүү, орус жана кыргыз тилдеринде.", svcD6: "Каармандарды түзөм жана алардын сырткы көрүнүшүн бардык кадрда жана сериядо бирдей кармайм.", svcD7: "Instagram, Facebook жана башка социалдык тармактар үчүн кыска вертикалдуу роликтер.", svcD8: "Бир эле каармандар жана бирдей стиль менен бир нече серияга созулган окуялар.",
   aboutP2: "Мен «VIBES» долбоорунда (Кыргызстандагы SOS Балдар айылдары) жумушка орноштуруу боюнча адис болуп иштейм, ошондуктан жаштар менен кандай сүйлөшүүнү жана татаал нерсени жөнөкөй түшүндүрүүнү жакшы билем.",
   carLbl: "Портфолионун ичинде барактоо", carPrev: "Артка", carNext: "Алдыга",
       f0T: "Портфолио",
@@ -650,6 +660,7 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
       langLabel: "language", langAria: "Page language", avail: "Open for projects · Kyrgyzstan and online",
   aboutP3: "Hi, I'm Perizat. I'm a trainer: I run trainings on basic AI tools and teach basic AI skills in plain language, hands-on.", svc9: "AI tools trainings", svc10: "Basic AI skills coaching",
   aboutP4: "I can also run SMM and PR for projects and organizations.", svc11: "SMM and PR",
+  svcD9: "After my trainings, participants understand the basics of AI: what it is, what it can be used for and how, in work and in life, and start using AI tools with confidence.", svcD10: "I teach how to use AI from scratch, in plain language and hands-on: from the first prompts to confident use at work.", svcD11: "I can build a strategy and put together an SMM plan for your project or organization.", svcD1: "Reports and complex data can be turned into videos: figures, processes and project results become clear in a minute.", svcD2: "Stories and fairy tales as cartoons: from the idea and storyboard to a finished cartoon with voiceover.", svcD3: "A frame-by-frame plan of the future video: I show how the story will look before the video is made.", svcD4: "Clay animation: warm, recognizable characters for stories and social media.", svcD5: "I write scripts for videos and series: short, clear, in Russian and Kyrgyz.", svcD6: "I create characters and keep their look the same across all frames and episodes.", svcD7: "Short vertical videos for Instagram, Facebook and other social networks.", svcD8: "Multi-episode stories with the same heroes and one consistent style.",
   aboutP2: "I work as an employment specialist at the VIBES project (SOS Children's Villages Kyrgyzstan), so I know how to talk to young people and explain complex things simply.",
   carLbl: "Browse the portfolio", carPrev: "Previous", carNext: "Next",
       f0T: "Portfolio",
@@ -851,6 +862,21 @@ footer { max-width: 1240px; margin: clamp(48px, 7vw, 88px) auto 0; border-top: 1
 })();
 </script>
 
+<script>
+(function () {
+  var ul = document.querySelector('.svcs'), panel = document.getElementById('svcPanel'); if (!ul || !panel) return;
+  ul.addEventListener('click', function (e) {
+    var b = e.target.closest('.svc-btn'); if (!b) return;
+    var open = b.getAttribute('aria-expanded') === 'true';
+    ul.querySelectorAll('.svc-btn').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    panel.querySelectorAll('p').forEach(function (p) { p.hidden = true; });
+    if (open) { panel.hidden = true; return; }
+    b.setAttribute('aria-expanded', 'true');
+    document.getElementById(b.getAttribute('data-d')).hidden = false;
+    panel.hidden = false;
+  });
+})();
+</script>
 <script>
 (function () {
   var tr = document.getElementById('pftrack'); if (!tr) return;
